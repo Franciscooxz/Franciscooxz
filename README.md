@@ -59,6 +59,7 @@ Sitio de Team Colombia para la Overwatch World Cup.
 
 | Proyecto | Qué es | Stack |
 |----------|--------|-------|
+| [**Auren**](https://github.com/Franciscooxz/auren-robot) | Asistente robótico y simulador Android. Proyecto personal: simulación local, telemetría y modo demo sin credenciales | Kotlin · Android · C++ · JNI · WebView · Python |
 | [**RankHunter**](https://github.com/Franciscooxz/RankHunter) | Salas en vivo para adivinar el rango de un clip | NestJS · Prisma · PostgreSQL · React |
 | [**Agrovision**](https://github.com/Franciscooxz/Agrovision) | Monitoreo agrícola en tiempo real | Next.js · Express · FastAPI · MongoDB |
 | [**Contaflow**](https://github.com/Franciscooxz/Pacioli) | Facturas DIAN hacia Odoo | FastAPI · Celery · Redis |
